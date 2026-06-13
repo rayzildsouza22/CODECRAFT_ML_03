@@ -1,0 +1,10 @@
+# Ignore dataset images and generated outputs
+/dataset/*
+!/dataset/.gitkeep
+/images/*
+!/images/.gitkeep
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
